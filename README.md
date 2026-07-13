@@ -5,8 +5,8 @@
 ## 开发环境
 
 - Unity 2022.3.62f2c1 (LTS)
-- URP 14.0.2
-- Visual Studio 2022 / VSCode / Rider / Cursor
+- URP 14.0.12
+- VSCode / Cursor
 
 ## 集成插件
 
@@ -14,6 +14,7 @@
 
 - [ArkSharp](https://github.com/flu3d/arksharp) C# 开发工具箱
 - [UniTask](https://github.com/Cysharp/UniTask) 高性能异步编程框架
+- [YooAsset](https://github.com/tuyoogame/YooAsset) 资源管理与热更新框架
 - [Ingame Debug Console](https://github.com/yasirkula/UnityIngameDebugConsole) 游戏内调试控制台
 - [Runtime Inspector](https://github.com/yasirkula/UnityRuntimeInspector) 运行时对象查看器
 - [Loop Scroll Rect](https://github.com/qiankanglai/LoopScrollRect) 循环滚动列表优化
@@ -28,25 +29,10 @@
 
 ## 项目结构
 
-```
-UnityPlayground/
-├── Assets/                         # Unity项目主目录
-│   ├── Content/                    # 游戏内容资源目录
-│   │   └── Blueprints/             # 蓝图脚本
-│   ├── Scripts/                    # 项目代码
-│   │   ├── Framework/              # 框架层代码，可热更新
-│   │   ├── Gameplay/               # 游戏玩法目录，可热更新
-│   │   │   ├─ Modules/             # 业务功能模块，每一个业务模块单独一个目录
-│   │   │   ├─ Blueprints/          # 蓝图节点代码
-│   │   │   └─ Test/                # 游戏玩法测试代码
-│   │   └── Editor/                 # 通用编辑器扩展
-│   ├── Settings/                   # Unity配置文件
-│   └── Plugins/                    # 原生插件与第三方工具
-├── Packages/                       # Unity包管理器配置和部分第三方库
-├── ProjectSettings/                # Unity项目设置
-├── AGENTS.md                       # AI Agent开发指引
-└── README.md                       # 本文档
-```
+- `Assets/Scripts/`：`Framework`（框架层，可热更新）、`Gameplay`（玩法层，可热更新）与 `Editor`
+- `Assets/Content/`：游戏内容资源（蓝图与美术资产）
+
+完整目录结构与开发约定见 [AGENTS.md](AGENTS.md)。
 
 ## 许可证
 
