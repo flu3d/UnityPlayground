@@ -14,14 +14,14 @@
       "dependencies": {
         "com.unity.test-framework": "1.1.9"
       },
-      "hash": "38fecf55e4fd94ccfe58a92ed8ad1a529ba1694e"
+      "hash": "fd8ff1fb700caf062eb5cce364c1d0a85f99ebe6"
     },
     "com.code-philosophy.hybridclr": {
       "version": "https://github.com/focus-creative-games/hybridclr_unity.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "01754c8fb47bd49697b3428993109e7a972a7968"
+      "hash": "e4def761d69b27b7b51a5de0f6d272861416a2d6"
     },
     "com.codewriter.triinspector": {
       "version": "https://github.com/codewriter-packages/Tri-Inspector.git",
@@ -30,21 +30,21 @@
       "dependencies": {
         "com.unity.localization": "1.0.0"
       },
-      "hash": "bd1d662b53cff58b86c2cef02b284a52ce964cae"
+      "hash": "3b206f6b26c9724a5bd3f76dabcc27df7aad91b9"
     },
     "com.cysharp.csprojmodifier": {
       "version": "https://github.com/Cysharp/CsprojModifier.git?path=src/CsprojModifier/Assets/CsprojModifier",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "dcb90c5ff6d81da7a940f1fca198128636abbda3"
+      "hash": "160444836baf08941528a3667220600cb9047452"
     },
     "com.cysharp.unitask": {
       "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "73a63b7f672b88f7e9992f6917eb458a8cbb6fa9"
+      "hash": "ceac8d6946b1125fe782cd171fbcb245b567dbf9"
     },
     "com.flu3d.arksharp": {
       "version": "file:com.flu3d.arksharp",
@@ -59,7 +59,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "a7c6b49a0141a5bff9b1983e38137522ef61977d"
+      "hash": "acc1c7bc9ea34c33b830e40316fca52553878d29"
     },
     "com.hfcred.animationrepathing": {
       "version": "https://github.com/hfcRed/Animation-Repathing.git",
@@ -69,14 +69,14 @@
       "hash": "497fd0db5fd19dbe68500bcce39035285b70e581"
     },
     "com.tuyoogame.yooasset": {
-      "version": "2.3.16",
+      "version": "2.3.19",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.scriptablebuildpipeline": "1.21.25",
         "com.unity.modules.assetbundle": "1.0.0",
         "com.unity.modules.unitywebrequest": "1.0.0",
-        "com.unity.modules.unitywebrequestassetbundle": "1.0.0"
+        "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+        "com.unity.scriptablebuildpipeline": "1.21.25"
       },
       "url": "https://package.openupm.com"
     },
@@ -94,20 +94,6 @@
         "com.unity.modules.tilemap": "1.0.0",
         "com.unity.modules.uielements": "1.0.0"
       }
-    },
-    "com.unity.addressables": {
-      "version": "1.22.3",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.scriptablebuildpipeline": "1.21.25",
-        "com.unity.modules.assetbundle": "1.0.0",
-        "com.unity.modules.imageconversion": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.unitywebrequest": "1.0.0",
-        "com.unity.modules.unitywebrequestassetbundle": "1.0.0"
-      },
-      "url": "https://packages.unity.cn"
     },
     "com.unity.ai.navigation": {
       "version": "1.1.7",
@@ -129,7 +115,7 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.burst": {
-      "version": "1.8.25",
+      "version": "1.8.29",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -139,7 +125,7 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.cinemachine": {
-      "version": "2.10.5",
+      "version": "2.10.7",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -159,7 +145,7 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.device-simulator.devices": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -189,21 +175,12 @@
       },
       "url": "https://packages.unity.cn"
     },
-    "com.unity.ide.rider": {
-      "version": "3.0.38",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.ext.nunit": "1.0.6"
-      },
-      "url": "https://packages.unity.cn"
-    },
     "com.unity.ide.visualstudio": {
-      "version": "2.0.25",
+      "version": "2.0.27",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.test-framework": "1.1.31"
+        "com.unity.test-framework": "1.1.33"
       },
       "url": "https://packages.unity.cn"
     },
@@ -217,14 +194,11 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.localization": {
-      "version": "1.5.2",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.addressables": "1.21.9",
-        "com.unity.nuget.newtonsoft-json": "3.0.2"
-      },
-      "url": "https://packages.unity.cn"
+      "version": "https://github.com/codewriter-packages/Unity-Localization-Stub-for-Tri-Inspector.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "184244fa1721e8e5da6aff2aca29b92f0a1e5ec7"
     },
     "com.unity.mathematics": {
       "version": "1.2.6",
@@ -234,7 +208,7 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.memoryprofiler": {
-      "version": "1.1.9",
+      "version": "1.1.12",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -254,7 +228,7 @@
       "url": "https://packages.unity.cn"
     },
     "com.unity.nuget.newtonsoft-json": {
-      "version": "3.2.1",
+      "version": "3.2.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -392,21 +366,21 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "610157ad762084380380148ba8ce14e266a6da97"
+      "hash": "a122dc90cbe2d4cc2669ddad00b12b3917ef934b"
     },
     "com.yasirkula.ingamedebugconsole": {
       "version": "https://github.com/yasirkula/UnityIngameDebugConsole.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "80c0c42131d4824f9ff6439eda11c2378251fe6d"
+      "hash": "d6cd6cef038c980a47eef5508642a7bb43eae98d"
     },
     "com.yasirkula.runtimeinspector": {
       "version": "https://github.com/yasirkula/UnityRuntimeInspector.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "f8755d61a7b535cc626630e54478ca162ab97ff6"
+      "hash": "ec8421f717664d75493e7132cbe16f2cfdbbf946"
     },
     "me.qiankanglai.loopscrollrect": {
       "version": "https://github.com/qiankanglai/LoopScrollRect.git",
@@ -415,7 +389,7 @@
       "dependencies": {
         "com.unity.ugui": "1.0.0"
       },
-      "hash": "77cdcf4aa4c5ccac40b2f13a14eae83eab44c441"
+      "hash": "cb18906158c4ddcef902e23fe84e0c275cd6da04"
     },
     "nuget-packages": {
       "version": "file:nuget-packages",

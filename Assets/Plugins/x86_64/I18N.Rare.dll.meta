@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 2dece586bd099124a8eb46b6bc73f4a5
+guid: 0e79b6fbb038a4f4c96c149e2a8913bc
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -28,11 +28,11 @@ PluginImporter:
     second:
       enabled: 1
       settings:
-        CPU: x86_64
+        CPU: AnyCPU
   - first:
       Standalone: OSXUniversal
     second:
-      enabled: 1
+      enabled: 0
       settings:
         CPU: x86_64
   - first:
@@ -46,7 +46,7 @@ PluginImporter:
     second:
       enabled: 1
       settings:
-        CPU: x86_64
+        CPU: AnyCPU
   - first:
       Windows Store Apps: WindowsStoreApps
     second:

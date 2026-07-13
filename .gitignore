@@ -469,3 +469,8 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Claude
+*.local.json
+*.local.md
+
