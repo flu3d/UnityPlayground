@@ -1,1 +1,1 @@
-{"AdditionalImports":[{"Path":"ProjectSettings/CSharpLangVersion.props","Position":0}],"AdditionalImportsAdditionalProjects":["Gameplay.csproj"],"EnableAddAnalyzerReferences":false,"AddAnalyzerReferencesAdditionalProjects":[]}
+{"AdditionalImports":[{"Path":"ProjectSettings/CSharpLangVersion.props","Position":0}],"AdditionalImportsAdditionalProjects":["Gameplay.csproj","ArkSharp.csproj","ArkSharp.Test.csproj"],"EnableAddAnalyzerReferences":false,"AddAnalyzerReferencesAdditionalProjects":[]}
