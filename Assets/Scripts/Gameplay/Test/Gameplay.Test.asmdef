@@ -1,0 +1,21 @@
+{
+	"name": "Gameplay.Test",
+	"rootNamespace": "Ludum.Gameplay.Test",
+	"references": [
+		"Gameplay"
+	],
+	"includePlatforms": [
+		"Editor"
+	],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": false,
+	"defineConstraints": [],
+	"versionDefines": [],
+	"noEngineReferences": false,
+	"optionalUnityReferences": [
+		"TestAssemblies"
+	]
+}
