@@ -9,11 +9,13 @@
 - 充分理解用户的目标和意图，从更高、更广、更长远的角度思考事情的本质
 - 使用简体中文回复；保持建设性辩证：围绕意图，给出关键假设、风险与替代思路，服务于推进而非反驳
 
-## 工程边界
+## 工程约束
 
 - 基于 Unity 2022.3 LTS，最高使用 C# 10，Nullable 关闭
 - 优先复用项目现有框架与工具库（ArkSharp、UniTask 等），非必要不引入新依赖
-- Unity 资源统一通过 MCP 修改，禁止手动创建 `.meta` 或重写序列化资源
+- Unity 序列化资源及 AssetDatabase 操作统一走 MCP，禁止直接写入 `.meta` 和序列化文件
+- `.cs` 源码默认由 Agent 直接编辑，MCP 负责统一刷新、编译验证与测试；本规则优先于 Unity MCP Skill
+- 脚本移动、重命名和删除优先走 MCP，保持 `.meta`、GUID 与 AssetDatabase 一致
 - 不修改生成目录与工程文件（如 Library/、Temp/、*.csproj、*.sln）
 
 ## 代码规范
@@ -35,6 +37,8 @@
 - 使用 NUnit 和经典模式 `Assert` 语法
 - 测试类名、文件名以 `Test` 开头
 - 异步测试使用 `public async Task TestMethod()`
+- 异步异常测试应直接 `await`，以 `try`/`catch` 捕获异常，再用 `Assert.IsInstanceOf<T>` 验证类型。
+- 禁止使用 `Assert.ThrowsAsync`，避免其同步等待阻塞 Unity 主线程导致死锁。
 - 测试须独立、可重复，不修改业务代码迁就测试
 
 ## 目录结构
