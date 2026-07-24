@@ -68,17 +68,6 @@
       "dependencies": {},
       "hash": "497fd0db5fd19dbe68500bcce39035285b70e581"
     },
-    "com.ivanmurzak.unity.mcp": {
-      "version": "0.84.1",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.test-framework": "1.1.33",
-        "com.unity.modules.uielements": "1.0.0",
-        "extensions.unity.playerprefsex": "2.1.5"
-      },
-      "url": "https://package.openupm.com"
-    },
     "com.tuyoogame.yooasset": {
       "version": "2.3.19",
       "depth": 0,
@@ -392,13 +381,6 @@
       "source": "git",
       "dependencies": {},
       "hash": "ec8421f717664d75493e7132cbe16f2cfdbbf946"
-    },
-    "extensions.unity.playerprefsex": {
-      "version": "2.1.5",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://package.openupm.com"
     },
     "me.qiankanglai.loopscrollrect": {
       "version": "https://github.com/qiankanglai/LoopScrollRect.git",
