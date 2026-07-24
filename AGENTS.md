@@ -1,6 +1,7 @@
 # 开发指南
 
-遵循通用开发规范 [docs/DEV-GUIDE.md](docs/DEV-GUIDE.md)。
+遵循通用开发规范 [docs/DEV-GUIDE.md](docs/DEV-GUIDE.md)；
+遵循Unity操作规范 [docs/UNITY-GUIDE.md](docs/UNITY-GUIDE.md)；
 本文补充本项目的特定约束，冲突时以本文为准。
 
 ## 核心要求
