@@ -225,8 +225,7 @@ namespace Unity.Pipeline.Tests.Editor
             var response = await m_PipelineClient.PostJsonAsync("/api/exec", invalidRequest);
             var responseContent = response.RawResponse;
 
-            LogAssert.Expect(LogType.Error,
-                "ExecuteCommandByName: Parameter validation failed: Required parameter 'message' is missing or empty");
+            LogAssert.Expect(LogType.Error, "ExecuteCommandByName: Parameter validation failed: Required parameter 'message' is missing or empty");
 
             // Assert - Should return validation error
             Assert.IsFalse(response.IsSuccess, "Should return error for missing required parameter");

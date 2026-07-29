@@ -50,16 +50,16 @@ $env:UNITY_CLI_CHANNEL='beta'; irm https://public-cdn.cloud.unity3d.com/hub/prod
 
 #### ⚠️ 修改版安装方法（网络被重定向时）
 
-**如果装到的版本号低于 `1.0.0`（例如 `0.1.0`）**，说明官方下载地址在你的网络里被重定向了。此时请改用「**指定版本号 + 修改版安装脚本**」重新安装——该脚本会跳过校验，重新按「当前已知最新版本」`1.0.0-beta.2` 进行安装：
+**如果装到的版本号低于 `1.0.0`（例如 `0.1.0`）**，说明官方下载地址在你的网络里被重定向了。此时请改用「**指定版本号 + 修改版安装脚本**」重新安装——该脚本会跳过校验，重新按「当前已知最新版本」`1.0.0-beta.3` 进行安装：
 
 ```
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.sh | UNITY_CLI_CHANNEL=beta UNITY_CLI_VERSION=1.0.0-beta.2 bash
+curl -fsSL https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.sh | UNITY_CLI_CHANNEL=beta UNITY_CLI_VERSION=1.0.0-beta.3 bash
 ```
 
 ```
 # Windows (PowerShell)
-$env:UNITY_CLI_CHANNEL='beta'; & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.ps1))) -Target 1.0.0-beta.2
+$env:UNITY_CLI_CHANNEL='beta'; & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.ps1))) -Target 1.0.0-beta.3
 ```
 
 ---
