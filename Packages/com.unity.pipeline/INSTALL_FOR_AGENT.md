@@ -22,16 +22,16 @@
 unity --version
 ```
 
-有效版本包括 `1.0.0-beta.2` 和 `1.0.0` 及以上版本。若当前版本有效则跳过安装，否则直接执行修改版安装脚本：
+有效版本包括 `1.0.0-beta.3` 和 `1.0.0` 及以上版本。若当前版本有效则跳过安装，否则直接执行修改版安装脚本：
 
 ```powershell
 # Windows (PowerShell)
-$env:UNITY_CLI_CHANNEL='beta'; & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.ps1))) -Target 1.0.0-beta.2
+$env:UNITY_CLI_CHANNEL='beta'; & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.ps1))) -Target 1.0.0-beta.3
 ```
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.sh | UNITY_CLI_CHANNEL=beta UNITY_CLI_VERSION=1.0.0-beta.2 bash
+curl -fsSL https://raw.githubusercontent.com/rocwood/unity-cli-2022-mod/main/cli/install.sh | UNITY_CLI_CHANNEL=beta UNITY_CLI_VERSION=1.0.0-beta.3 bash
 ```
 
 安装后刷新当前进程的 `PATH`，或启动一个继承最新环境变量的新 shell，再执行 `unity --version`。
